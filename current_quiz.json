@@ -1,397 +1,397 @@
 {
-  "session_title": "Morning Simulation Paper (2026-12-14 08:00 HKT)",
-  "updated_at": "2026-12-14 09:26:36",
+  "session_title": "Morning Simulation Paper (2026-12-16 08:00 HKT)",
+  "updated_at": "2026-12-16 12:35:17",
   "total_questions": 30,
   "questions": [
     {
       "id": 1,
-      "scenario": "During the erection of precast structural column-beam connection nodes, the Authorized Signatory (AS) of an RGBC discovers that several embedded high-strength anchor bolts exhibit critical metallurgical micro-cracks that deviate from the material specifications in the approved plans. The developer urges the contractor to patch the surface defects with non-shrink structural grout to avoid construction delay. What is the statutory obligation of the RGBC under the Buildings Ordinance?",
+      "scenario": "An RGBC's site team discovers that a major sub-contractor installed structural high-tensile anchor bolts for an overhead skybridge transfer frame that fail tensile proof tests and diverge significantly from the approved structural plans. If the RGBC's Authorized Signatory fails to report this condition, what specific statutory duty under the Buildings Ordinance is breached?",
       "options": [
-        "A. The RGBC may proceed with the epoxy patching provided that a registered independent testing laboratory verifies the in-situ pull-out capacity of the grouted anchors.",
-        "B. Under Section 9(5)(b) of the Buildings Ordinance, the RGBC must give immediate written notice of the material divergence and defective materials to the Building Authority, Authorized Person, and Registered Structural Engineer.",
-        "C. The RGBC is only required to notify the Registered Structural Engineer and record the issue in the site safety logbook without notifying the Building Authority.",
-        "D. The RGBC must immediately file Form BA14 to report the defective materials to the Building Authority within 24 hours."
+        "A. Section 9(5)(a), by failing to ensure continuous safety supervision of erection works only",
+        "B. Section 9(5)(b), by failing to give immediate written notice to the Building Authority of a material divergence or defect in the building works",
+        "C. Section 14(1), by commencing the skybridge works without having obtained prior written planning permission from the Town Planning Board",
+        "D. Section 17(1), by failing to notify the Registered Structural Engineer before replacing anchor bolts"
       ],
       "correctIndex": 1,
-      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 9(5)(b) & (c)",
-      "rationale": "Pursuant to Section 9(5)(b) of the Buildings Ordinance (Cap. 123), a registered general building contractor must give written notice to the Building Authority, the Authorized Person, and the Registered Structural Engineer if it finds that carrying out building works would diverge materially from the approved plans or if any defect exists in the construction works. Furthermore, Section 9(5)(c) mandates the contractor to ensure all materials used are suitable and not defective. Patching without formal notification and approval violates statutory requirements, and Form BA14 is a completion certificate, not a defect notice."
+      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 9(5)(b)",
+      "rationale": "Under BO Section 9(5)(b), a registered general building contractor must give immediate written notice to the Building Authority if any material divergence from the approved plan or any defect in the building works or street works occurs. Anchor bolts failing tensile proof tests and diverging from approved plans constitute a material divergence and defect, making Section 9(5)(b) the exact statutory duty breached."
     },
     {
       "id": 2,
-      "scenario": "The Building Authority granted consent for the construction of rock-socketed steel H-piles with an express condition imposed under Section 17(1) requiring pre-drilling holes to be sunk to at least 5 m below the anticipated rock socket tip prior to driving or socketing. Facing critical project milestone deadlines, the RGBC proceeds with rock socket drilling on five piles where pre-drilling reached only 2 m into bedrock. Which statutory offence has the RGBC committed?",
+      "scenario": "During the construction of deep rock-socketed steel H-piles, the Building Authority imposes conditions under Section 17(1) requiring proof drilling down to 5 metres below the pile tips prior to concreting. The RGBC fails to carry out the required proof drilling and proceeds with final concreting of 6 piles. What statutory liability does the RGBC face under Section 40 of the Buildings Ordinance?",
       "options": [
-        "A. Section 40(2A)(b), for failing to provide continuous supervision during piling installation.",
-        "B. Section 40(2AA), for failing to comply with a condition imposed by the Building Authority under Section 17(1), carrying a maximum fine of HK$1,000,000 and imprisonment for 2 years.",
-        "C. Section 40(1AA), for submitting a false or misleading declaration regarding the rock-head level.",
-        "D. Section 40(2C), for defying a statutory cease works order issued by the Buildings Department."
+        "A. The RGBC commits an offence under Section 40(2AA) for failing to comply with an order or requirement under Section 17(1), liable to a fine of $250,000 and 6 months' imprisonment",
+        "B. The RGBC is only liable to an administrative reprimand from the Authorized Person without statutory criminal penalties",
+        "C. The RGBC is liable under Section 40(1A) to a fine at level 4 and 1 year's imprisonment for structural non-compliance",
+        "D. The RGBC commits an offence under Section 40(6) with an administrative fine not exceeding $50,000"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "statutoryRef": "Buildings Ordinance (Cap. 123) Section 17(1) & Section 40(2AA)",
-      "rationale": "Section 17(1) of the Buildings Ordinance empowers the Building Authority to attach conditions to consents or approvals (such as mandatory pre-drilling depths). Under Section 40(2AA), any person who fails to comply with any condition imposed under Section 17(1) commits an offence and is liable on conviction to a maximum fine of HK$1,000,000 and to imprisonment for 2 years. Section 40(2C) concerns non-compliance with cease works orders, Section 40(1AA) applies to false statements, and Section 40(2A)(b) pertains to divergence without approval."
+      "rationale": "Under Section 40(2AA) of the Buildings Ordinance, any person who fails to comply with any order made or condition imposed under Section 17(1) (such as testing or proof drilling requirements) commits an offence and is liable on conviction to a fine of $250,000 and to imprisonment for 6 months."
     },
     {
       "id": 3,
-      "scenario": "An RGBC received written consent under Section 16(1)(b) to commence superstructure works on 5 May 2024. Concrete casting of the first floor slab commenced on 20 May 2024. Due to a contractual dispute between the main contractor and the client, all construction operations on site completely ceased on 10 June 2024 and remained idle until 25 September 2024. The client then directs the RGBC to resume concreting the upper floors immediately. What is the statutory status of the consent?",
+      "scenario": "An RGBC obtained written consent under Section 16(1)(b) to construct a 20-storey tower on 1 March. Due to developer cash-flow problems, physical works never commenced on site by 2 June. On 10 June, the developer secures new financing and instructs the RGBC to mobilize plant and commence excavation immediately. How does the Buildings Ordinance govern this situation?",
       "options": [
-        "A. The consent remains valid because it was exercised within 3 months of issuance, and the project is within the overall 24-month contract completion period.",
-        "B. The consent is deemed revoked under Section 20(1) because works, having commenced, were suspended for more than 3 months; works can only resume after obtaining renewal of consent via Form BA9 under Section 20(2).",
-        "C. The consent has expired under B(A)R Regulation 27, and the AP must submit fresh structural general building plans via Form BA1.",
-        "D. The RGBC can resume works immediately provided that a revised site supervision plan is resubmitted under Form BA10."
+        "A. The consent remains valid for 12 months under Regulation 27 of the Building (Administration) Regulations",
+        "B. Consent is deemed revoked under Section 20(1) because works did not commence within 3 months; works cannot start until a renewal of consent is applied for via Form BA9 and granted under Section 20(2)",
+        "C. The contractor may proceed immediately provided a Form BA10 notice of commencement is submitted 24 hours prior to work",
+        "D. The consent automatically extends by an additional 3 months if no written objection is received from the Building Authority"
       ],
       "correctIndex": 1,
-      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 20(1) & (2); Building (Administration) Regulations (Cap. 123A) Regulation 34 & Specified Form BA9",
-      "rationale": "Under Section 20(1) of the Buildings Ordinance (Cap. 123), consent given by the Building Authority is deemed revoked if the building works are not commenced within 3 months of consent, OR if commenced, are suspended for a period of more than 3 months. From 10 June 2024 to 25 September 2024 exceeds 3 months of continuous suspension. Consequently, the consent is deemed revoked by operation of law. Works can only lawfully resume after applying for and obtaining a renewal of consent from the Building Authority under Section 20(2) using Specified Form BA9 pursuant to B(A)R Regulation 34. B(A)R Regulation 27 was repealed."
+      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 20(1) & (2); Building (Administration) Regulations (Cap. 123A) Regulation 34",
+      "rationale": "Under BO Section 20(1), written consent to commence or carry out building works is deemed to be revoked if the works are not commenced within 3 months of the date of the consent (or if commenced, are suspended for more than 3 months). B(A)R Regulation 27 is repealed. Under Section 20(2) and B(A)R Regulation 34, an application for renewal of consent must be made using Specified Form BA9 before works can legally proceed."
     },
     {
       "id": 4,
-      "scenario": "Upon completion of a 15-storey residential development, the Authorized Person submits an application for an Occupation Permit (OP) under Section 21. During the site audit, the Building Authority finds that the permanent foul drainage system from the building has not been connected to the public sewer or any approved septic facility due to off-site municipal road opening delays. What action must the Building Authority take under Section 21(6)?",
+      "scenario": "An Authorized Person submits an application for an Occupation Permit (OP) for a newly completed composite building under Section 21 of the Buildings Ordinance. The Building Authority conducts an inspection and finds that a required 2-hour fire-rated protected exit passageway at ground floor was narrowed by 600 mm due to an unauthorized management counter built by the contractor. On what statutory ground may the Building Authority refuse the OP under Section 21(6)?",
       "options": [
-        "A. The Building Authority must refuse to issue the Occupation Permit pursuant to Section 21(6)(c).",
-        "B. The Building Authority may grant a temporary Occupation Permit with a 6-month validity period subject to holding a financial bond under Section 21(3).",
-        "C. The Building Authority must issue the Occupation Permit under Section 21(2) if the structural frame is certified stable under Form BA14.",
-        "D. The Building Authority may issue an Occupation Permit provided the RGBC installs temporary effluent storage tanks certified by EPD."
+        "A. Section 21(6)(a), because the building diverges in a material manner from the plans approved by the Building Authority",
+        "B. Section 21(6)(b), because the fire service installations have not been tested by the Water Authority",
+        "C. Section 21(6)(f), because the site boundaries have not been marked by the Lands Department",
+        "D. Section 21(6)(g), because the drainage connection fees have not been settled"
       ],
       "correctIndex": 0,
-      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 21(6)(c)",
-      "rationale": "Under Section 21(6)(c) of the Buildings Ordinance (Cap. 123), the Building Authority shall refuse to issue an occupation permit where the building works are not provided with adequate drainage works, or where the drainage works have not been connected to the public sewer (or an approved disposal facility where no sewer exists). The statute dictates mandatory refusal ('the Building Authority shall refuse to issue') rather than discretionary issuance or granting conditional temporary permits for incomplete foul drainage connections."
+      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 21(6)(a)",
+      "rationale": "Under BO Section 21(6)(a), the Building Authority may refuse to issue a temporary occupation permit or an occupation permit if the building or any part thereof diverges in a material manner from the plans approved by the Building Authority. Narrowing a designated statutory fire escape route by 600 mm represents a serious material divergence from approved architectural plans."
     },
     {
       "id": 5,
-      "scenario": "During an unexpected site inspection of a 9-metre-deep excavation, a Buildings Department officer observes severe lateral soil movement, shearing of corner waling brackets, and excessive ground settlement threatening an adjacent roadway. The Building Authority immediately serves a written Cease Works Order on the RGBC under Section 23(1). Despite the order, the RGBC continues excavation without installing remedial struts. What criminal liability does the RGBC incur?",
+      "scenario": "During ongoing substructure works, an unexpected underground collapse occurs near a public highway. The Building Authority determines under Section 23(1) that continuing the works is causing or likely to cause a risk of injury to persons or damage to property, and serves a Cease Works Order on the RGBC. If the RGBC defies the order and continues driving sheet piles, what is the maximum criminal penalty under Section 40(2C)?",
       "options": [
-        "A. The RGBC is liable under Section 40(1A) to a fine of HK$50,000 and a daily fine of HK$5,000.",
-        "B. The RGBC commits an offence under Section 40(2C) and is liable on conviction to a fine of HK$250,000, imprisonment for 1 year, and a daily fine of HK$25,000 for each day the offence continues.",
-        "C. The RGBC commits a civil breach of contract only, and the Building Authority must apply to a magistrate for an injunction before prosecuting.",
-        "D. The RGBC is liable to disciplinary action under Section 13 only, with a maximum pecuniary penalty of HK$100,000."
+        "A. A fine of $50,000 and 3 months' imprisonment",
+        "B. A fine of $100,000 and 6 months' imprisonment",
+        "C. A fine of $250,000 and 1 year's imprisonment, plus a daily fine of $50,000",
+        "D. A fine of $1,000,000 and 3 years' imprisonment, plus a daily fine of $100,000"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "statutoryRef": "Buildings Ordinance (Cap. 123) Section 23(1) & Section 40(2C)",
-      "rationale": "Under Section 23(1) of the Buildings Ordinance (Cap. 123), the Building Authority may issue an order in writing requiring building works or street works to cease where works are being carried out in contravention of the Ordinance or are creating a risk of collapse. Section 40(2C) explicitly states that any person who fails to comply with an order given under Section 23(1) commits an offence and is liable on conviction to a fine of HK$250,000 and to imprisonment for 1 year, plus a further fine of HK$25,000 for each day during which the failure continues."
+      "rationale": "Under Section 40(2C) of the Buildings Ordinance, any person who fails to comply with an order made by the Building Authority under Section 23(1) (Cease Works Order) commits an offence and is liable on conviction to a fine of $250,000 and to imprisonment for 1 year, and to a further fine of $50,000 for each day during which the failure continues."
     },
     {
       "id": 6,
-      "scenario": "A statutory order under Section 24(1) of the Buildings Ordinance was served on a property owner to demolish an unauthorized multi-storey structural steel framework. The owner failed to demolish the structure within the statutory compliance period. The Building Authority exercises its default powers under Section 24(3) to carry out the demolition using government contractors. Under Section 33, what financial consequences can be imposed on the owner?",
+      "scenario": "A statutory demolition order under Section 24(1) of the Buildings Ordinance is served on a building owner to demolish an extensive unauthorized steel truss canopy on the roof within 30 days. The owner fails to comply within the specified time, and the Building Authority executes the demolition works through a government contractor under Section 24(3). What statutory mechanism does the Building Authority use to recover costs?",
       "options": [
-        "A. The owner is liable only for direct labour costs with no statutory surcharge permitted.",
-        "B. The Building Authority may recover the full costs of the works from the owner, and under Section 33(4), may order that a surcharge not exceeding 20% of the expenses be added to the recoverable sum.",
-        "C. The Building Authority must seek an order from the Lands Tribunal before demanding recovery of any demolition expenses exceeding HK$50,000.",
-        "D. The Building Authority can only claim a fixed liquidated damage sum of HK$100,000 under Section 33(2)."
+        "A. Section 33(1), by certifying the cost and recovering it with a 20% surcharge as a debt due from the owner, which also constitutes a registered land charge under Section 33(4)",
+        "B. Section 40(1), by initiating private bailiff execution against the contractor's equipment",
+        "C. Section 13(4), by debiting the Disciplinary Board trust account",
+        "D. Section 24A(2), by attaching the rental income of all commercial tenants through the District Court"
       ],
-      "correctIndex": 1,
-      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 24(1), 24(3) & Section 33(1), (4)",
-      "rationale": "When a person fails to comply with a demolition order under Section 24(1), the Building Authority is empowered by Section 24(3) to execute the demolition works. Under Section 33(1), all expenses incurred by the Building Authority in doing the work are recoverable from the owner. Furthermore, Section 33(4) stipulates that the Building Authority may order a surcharge not exceeding 20% on the expenses recoverable where there has been failure to comply with a statutory notice or order."
+      "correctIndex": 0,
+      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 24(3) & Section 33(1), (4)",
+      "rationale": "Under BO Section 24(3), if an owner defaults on a Section 24(1) order, the Building Authority may cause the works to be carried out. Under Section 33(1), the cost thereof, certified by the BA, together with a surcharge not exceeding 20%, is recoverable as a civil debt from the person served. Furthermore, under Section 33(4), such certified sum may be registered against the property in the Land Registry, creating a statutory first charge."
     },
     {
       "id": 7,
-      "scenario": "Severe differential settlement and structural distress caused by nearby unauthorized tunneling render an 8-storey residential building structurally dangerous. The Building Authority applies to the District Court or a magistrate under Section 24A and secures a Closure Order. A tenant attempts to re-enter the building during the operative period of the Closure Order to retrieve furniture without written police or Building Authority permission. What is the legal implication under the Buildings Ordinance?",
+      "scenario": "Following intense hillside rainwater seepage, a 4-storey residential tenement building undergoes severe ground settlement, threatening sudden collapse. The Building Authority applies ex parte to the District Court under Section 24A for a Closure Order. Under Section 24A(4), who is statutorily authorized to close the building and secure its perimeter once the order is issued?",
       "options": [
-        "A. The tenant is entitled to enter provided they sign an indemnity waiver with the building management company.",
-        "B. The tenant commits an offence under Section 40(1B) of the Buildings Ordinance and is liable on conviction to a fine of HK$100,000, imprisonment for 1 year, and a daily fine of HK$25,000.",
-        "C. The tenant incurs only a civil trespass claim by the landlord, as Section 24A carries no criminal penalties for private occupants.",
-        "D. The tenant may enter if accompanied by a Registered Structural Engineer without requiring official statutory authorization."
+        "A. Any police officer or authorized officer of the Buildings Department, who may use such reasonable force as may be necessary",
+        "B. Exclusively the Registered General Building Contractor and its appointed Authorized Signatory",
+        "C. The Registered Structural Engineer and the Authorised Person jointly",
+        "D. The Fire Services Department Hazmat team accompanied by the District Officer"
       ],
-      "correctIndex": 1,
-      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 24A & Section 40(1B)",
-      "rationale": "Under Section 24A of the Buildings Ordinance, when a building is dangerous and a Closure Order is granted, entry by unauthorized persons is strictly prohibited. Section 40(1B) provides that any person who, without lawful authority or reasonable excuse, enters or is in any building or part thereof in respect of which a closure order is in force commits an offence and is liable on conviction to a fine of HK$100,000 and to imprisonment for 1 year, and to a further fine of HK$25,000 for each day during which the offence continues."
+      "correctIndex": 0,
+      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 24A(4)",
+      "rationale": "Under BO Section 24A(4), upon the issue of a Closure Order by the District Court, any police officer of or above the rank of inspector, or any public officer authorized by the Building Authority, may close the building and for that purpose use such reasonable force as may be necessary to remove persons and secure the premises."
     },
     {
       "id": 8,
-      "scenario": "To conceal a delivery of non-compliant rebar couplers that failed seismic strain-hardening tensile tests, an RGBC's Authorized Signatory knowingly signs and submits a falsified testing certificate and Form BA14 to the Building Authority, declaring that all installed couplers comply with PNAP APP-95 and the approved structural details. What is the AS's maximum statutory exposure under Section 40(1AA)?",
+      "scenario": "In submitting certified mill certificates and testing reports for high-yield structural steel members to the Buildings Department, an RGBC's Authorized Signatory knowingly alters the yield strength values to conceal sub-standard mill test results. Under Section 40(1AA) of the Buildings Ordinance, what maximum criminal liability does the Authorized Signatory face for this act?",
       "options": [
-        "A. A disciplinary reprimand under Section 13 and a fine not exceeding HK$100,000.",
-        "B. A fine of HK$1,000,000 and imprisonment for 3 years.",
-        "C. A fine of HK$250,000 and imprisonment for 1 year.",
-        "D. A fine of HK$500,000 with no custodial sentence for first-time offenders."
+        "A. A fine of $500,000 and imprisonment for 18 months",
+        "B. A fine of $1,000,000 and imprisonment for 3 years",
+        "C. A fine of $250,000 and imprisonment for 6 months",
+        "D. A fine of $100,000 and no custodial sentence"
       ],
       "correctIndex": 1,
       "statutoryRef": "Buildings Ordinance (Cap. 123) Section 40(1AA)",
-      "rationale": "Under Section 40(1AA) of the Buildings Ordinance (Cap. 123), any person who knowingly misrepresents a material fact in any plan, certificate, form, or document submitted to the Building Authority commits an offence and is liable on conviction to a fine of HK$1,000,000 and to imprisonment for 3 years. Knowingly certifying non-compliant structural components as compliant on statutory documents falls squarely within the scope of Section 40(1AA)."
+      "rationale": "Under BO Section 40(1AA), any person who knowingly misrepresents a material fact in any plan, certificate, form, report, notice or other document given to the Building Authority under the Buildings Ordinance commits an offence and is liable on conviction to a fine of $1,000,000 and to imprisonment for 3 years."
     },
     {
       "id": 9,
-      "scenario": "During cast-in-place cantilever transfer beam construction, an RGBC foreman skips the installation of half of the approved diagonal shear reinforcement to expedite cycle times. The RGBC AS notices the missing rebars on site but allows concreting to proceed. Two days after pour, massive shear cracking propagates, causing serious threat of sudden catastrophic collapse across an adjacent public footbridge. Under which provision should the RGBC and AS be prosecuted for maximum penalty?",
+      "scenario": "An RGBC's Authorized Signatory instructs the site crew to strip falsework and formwork from a long-span post-tensioned beam only 48 hours after casting, in flagrant breach of the approved construction method statement and structural specifications requiring 28 days of curing. The beam suffers extensive plastic shear cracking, threatening imminent collapse. What offence is committed under Section 40(2B)(b)?",
       "options": [
-        "A. Section 40(2A)(b), for carrying out works diverging from approved plans, carrying a maximum fine of HK$1,000,000 and 2 years' imprisonment.",
-        "B. Section 40(2B)(b), for carrying out building works in a manner likely to cause a risk of injury to any person or damage to any property, carrying a maximum fine of HK$1,000,000 and 3 years' imprisonment.",
-        "C. Section 40(2AA), for failing to comply with Section 17 conditions, carrying a fine of HK$250,000.",
-        "D. Section 40(1), for failing to appoint a Registered Safety Officer under the Factories and Industrial Undertakings Ordinance."
+        "A. Commencing works without consent under Section 14(1)",
+        "B. Carrying out works in such a manner as is likely to cause a risk of injury to any person or damage to any property, liable to a fine of $1,000,000 and 3 years' imprisonment",
+        "C. Obstructing a public officer under Section 37, liable to a fine at level 3 only",
+        "D. Providing false information to the Registered Structural Engineer under Section 40(1A)"
       ],
       "correctIndex": 1,
       "statutoryRef": "Buildings Ordinance (Cap. 123) Section 40(2B)(b)",
-      "rationale": "While diverging from approved plans is an offence under Section 40(2A)(b) (punishable by a fine of HK$1,000,000 and 2 years' imprisonment), Section 40(2B)(b) specifically targets any registered contractor directly concerned with carrying out building works in a manner that causes or is likely to cause a risk of injury to any person or damage to any property. An offence under Section 40(2B)(b) attracts a higher custodial sentence of up to 3 years' imprisonment and a fine of HK$1,000,000, making it the most severe applicable charge for reckless endangerment."
+      "rationale": "Under BO Section 40(2B)(b), any person who carries out, or causes to be carried out, any building works or street works in a manner that causes or is likely to cause a risk of injury to any person or damage to any property commits an offence and is liable on conviction to a fine of $1,000,000 and to imprisonment for 3 years."
     },
     {
       "id": 10,
-      "scenario": "A Contractors Disciplinary Board is convened under Section 11 of the Buildings Ordinance to hear charges against an RGBC and its Authorized Signatory following a series of gross negligence incidents. Upon concluding that the contractor has been guilty of statutory misconduct, what range of orders can the Disciplinary Board lawfully make under Section 13(4)?",
+      "scenario": "A Contractors Disciplinary Board is convened under Section 13 of the Buildings Ordinance to inquire into gross professional misconduct by an RGBC and its Authorized Signatory. Following proof of misconduct, the Board decides on statutory sanctions. Which of the following represents a lawful disciplinary order that the Board may make under Section 13(4)?",
       "options": [
-        "A. Order the contractor's name to be removed from the register permanently or for a specified term, order a fine not exceeding HK$250,000, and/or reprimand the contractor, but the board cannot impose a custodial prison sentence.",
-        "B. Order the RGBC to pay compensation to affected third parties and sentence the Authorized Signatory to a 6-month term of imprisonment.",
-        "C. Issue an immediate Cease Works Order under Section 23 and fine the contractor an unlimited amount as a court of record.",
-        "D. Impose a fine of up to HK$1,000,000 and disqualify the contractor's Directors from holding corporate directorships in Hong Kong."
+        "A. Sentencing the Authorized Signatory to a 6-month term of imprisonment",
+        "B. Ordering the contractor to pay a fine not exceeding $250,000 and ordering the contractor's name to be removed from the register permanently or for a specified period",
+        "C. Ordering immediate forfeiture of all plant and construction machinery on site to the Crown",
+        "D. Banning the contractor from tendering for private commercial works for a fixed 10-year period without removing them from the register"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "statutoryRef": "Buildings Ordinance (Cap. 123) Section 13(4) & (4A)",
-      "rationale": "Under Section 13(4) of the Buildings Ordinance (Cap. 123), a Disciplinary Board may: (a) order the name of the contractor or AS to be removed from the register permanently or for such period as the board thinks fit; (b) order a fine not exceeding HK$250,000; or (c) order that the contractor or AS be reprimanded. In addition, the Board may order payment of costs of the inquiry under Section 13(4A). Disciplinary boards are administrative statutory tribunals, not criminal courts, and have no legal jurisdiction to award custodial prison sentences or civil tort damages."
+      "rationale": "Under BO Section 13(4), upon inquiry, a Contractors Disciplinary Board may order that the contractor or authorized signatory be reprimanded, fined a sum not exceeding $250,000 (Section 13(4A)), or have their name removed from the register either permanently or for such period as the Board thinks fit. A Disciplinary Board has no jurisdiction to impose custodial sentences or order asset forfeiture."
     },
     {
       "id": 11,
-      "scenario": "A developer abruptly terminates its main contractor during ongoing superstructure construction and appoints a new Registered General Building Contractor (RGBC). The developer asks the incoming RGBC's Authorized Signatory (AS) to mobilize plant and commence casting the next transfer slab immediately, assuring the AS that the statutory change-of-contractor notification on Form BA8 will be submitted to the Building Authority within the statutory 7-day post-appointment window.",
+      "scenario": "A building owner dismisses their Registered General Building Contractor (RGBC) midway through foundation works due to commercial insolvency and appoints a replacement RGBC. The replacement RGBC receives the formal appointment under Specified Form BA8 and plans to proceed with site operations immediately. What statutory procedure must be satisfied before the new contractor can lawfully carry out any building works on site?",
       "options": [
-        "A. The RGBC may commence works immediately provided the developer executes Form BA8 within 7 days of the appointment date under Regulation 8(1) of the Building (Administration) Regulations.",
-        "B. The RGBC cannot lawfully carry out any building works until the Building Authority has received the Form BA8 and issued a fresh written consent under Section 16(1)(b) of the Buildings Ordinance.",
-        "C. The incoming RGBC can commence works provided the outgoing RGBC has already submitted its cessation notice under Regulation 8(2) of the Building (Administration) Regulations.",
-        "D. The incoming RGBC cannot lawfully execute building works until Form BA8 notifying its appointment has been submitted to the Building Authority under Regulation 8(1) of the Building (Administration) Regulations, but a fresh consent under Section 16(1)(b) is not statutorily required if existing consent remains valid."
+        "A. The new RGBC can immediately proceed once Form BA8 is signed by the client, without notifying the Building Authority until practical completion.",
+        "B. Form BA8 must be submitted to the Building Authority within 7 days of appointment, and a fresh application for consent to commence works must be submitted and approved by the Building Authority before works can resume.",
+        "C. The new RGBC must submit Form BA8 to the Building Authority, and existing consent remains valid automatically without any fresh consent application.",
+        "D. The new RGBC must submit Form BA10 giving at least 3 days notice without any need for Form BA8 submission by the Authorized Person."
       ],
-      "correctIndex": 3,
-      "statutoryRef": "Building (Administration) Regulations (Cap. 123A) Regulation 8(1), (2) & (3); Buildings Ordinance (Cap. 123) Section 9(1) & Section 14(1)",
-      "rationale": "Under Regulation 8(1) of the Building (Administration) Regulations, the employer must notify the Building Authority of the appointment of a registered contractor on the specified form (Form BA8) within 7 days of appointment. However, under Section 9(1) of the Buildings Ordinance, a contractor is only authorized to carry out building works for which it has been formally appointed and notified to the Building Authority. Carrying out building works prior to the submission of Form BA8 leaves the contractor without statutory standing on site, exposing both the contractor and AS to liability under Section 40(2A). A fresh consent under Section 16(1)(b) is not required merely due to a change of contractor, provided the existing consent has not expired or been revoked."
+      "correctIndex": 1,
+      "statutoryRef": "Building (Administration) Regulations (Cap. 123A) Regulation 8(1), (3) & Buildings Ordinance (Cap. 123) Section 14(1)",
+      "rationale": "Under B(A)R Regulation 8(1), when a contractor is appointed in place of another, notice in the specified form (Form BA8) signed by the building owner and the newly appointed RGBC must be submitted to the Building Authority within 7 days of the appointment. Under Section 14(1) of the Buildings Ordinance and established statutory procedures, upon termination and replacement of the contractor, existing consent lapses or is suspended, necessitating a fresh application for consent (or formal resumption of consent by BA) before works can lawfully recommence. Simply signing BA8 without fresh consent renders work unauthorized under Section 14(1)."
     },
     {
       "id": 12,
-      "scenario": "An RGBC was granted consent under Section 16(1)(b) of the Buildings Ordinance on 1 February to carry out excavation and lateral support (ELS) works. Due to protracted contractual disputes, no physical works commenced on site, and 2 months and 25 days have elapsed since consent was granted. The developer urges the RGBC to apply for a consent renewal using Form BA9.",
+      "scenario": "An RGBC was granted consent under Section 16(1)(b) of the Buildings Ordinance on 15 March to erect a 20-storey commercial superstructure. Due to extensive utility diversion delays on adjoining public roads, no building works could be commenced within 3 months of the date of consent. The RGBC seeks to commence superstructure works on 20 July. What is the statutory status of the consent and what legal action is mandatory?",
       "options": [
-        "A. Under Section 20(1) of the Buildings Ordinance, the consent is deemed revoked if works are not commenced within 3 months, and an application for renewal under Section 20(2) on Form BA9 must be submitted not less than 7 days before the expiration of that 3-month period pursuant to Regulation 34 of the Building (Administration) Regulations.",
-        "B. Form BA9 must be submitted at least 28 days prior to the expiration of the consent period, otherwise the consent automatically lapses and fresh plans must be approved under Section 14(1).",
-        "C. Consent does not expire as long as the site hoarding has been erected, and Form BA9 is only applicable where works have been physically commenced and subsequently suspended for more than 6 months.",
-        "D. An application on Form BA9 can be submitted at any time within 14 days after the 3-month period expires, during which the original consent remains provisionally active."
+        "A. The consent remains valid for 12 months from the date of grant, allowing the RGBC to commence anytime before the following 15 March by submitting Form BA10.",
+        "B. Under Section 20(1) of the Buildings Ordinance, the consent is deemed revoked because works were not commenced within 3 months; the RGBC must apply for renewal using Specified Form BA9 before works can commence.",
+        "C. The consent can be automatically revived by filing Form BA10 with at least 14 days prior notice to the Building Authority.",
+        "D. Consent is suspended for 28 days and will be automatically re-activated upon payment of a prescribed penalty fee under B(A)R Regulation 43."
       ],
-      "correctIndex": 0,
-      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 20(1) & (2); Building (Administration) Regulations (Cap. 123A) Regulation 34; Specified Form BA9",
-      "rationale": "Under Section 20(1) of the Buildings Ordinance, a consent to commence building works is deemed revoked if the works are not commenced within 3 months of the date of consent. Under Section 20(2), the Building Authority may renew such consent upon application. Regulation 34 of the Building (Administration) Regulations explicitly stipulates that an application under Section 20(2) for the renewal of consent shall be made on the specified form (Form BA9) not less than 7 days before the expiration of the period for which the consent was given. Failing to apply at least 7 days before the 3-month period lapses leads to irreversible deemed revocation."
+      "correctIndex": 1,
+      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 20(1), Section 20(2); Building (Administration) Regulations (Cap. 123A) Regulation 34 & Specified Form BA9",
+      "rationale": "Under Section 20(1) of the Buildings Ordinance (Cap. 123), consent to commence building works is deemed revoked if the works are not commenced within 3 months from the date of the grant of consent. To revive it, Section 20(2) and B(A)R Regulation 34 mandate an application for renewal of consent using Specified Form BA9 before any building works can lawfully proceed. Note that former B(A)R Regulation 27 was repealed and the 3-month rule is governed by Section 20(1)."
     },
     {
       "id": 13,
-      "scenario": "An RGBC receives statutory consent on 2 May and submits a Notice of Commencement (Form BA10) under Regulation 20(1) of the Building (Administration) Regulations on 8 May, specifying 16 May as the commencement date. Heavy rainflooding prevents the contractor from accessing the site on 16 May. On 26 May, ground conditions dry out, and the AS intends to break ground immediately relying on the previously submitted Form BA10.",
+      "scenario": "An RGBC obtains consent to construct an industrial building on 1 June. The Authorized Signatory intends to commence excavation on Friday, 12 June. The contractor delivers the statutory notice of commencement (Specified Form BA10) to the Buildings Department on Monday, 8 June. Can the RGBC lawfully commence excavation works on 12 June?",
       "options": [
-        "A. The RGBC may commence works on 26 May without any further notification, provided the commencement occurs within 3 months of the original Section 16(1)(b) consent date.",
-        "B. The RGBC cannot lawfully commence works on 26 May; under Regulation 20(2) of the Building (Administration) Regulations, if works are not commenced on the date specified in Form BA10, a fresh notice under Regulation 20(1) must be given at least 7 days prior to the new commencement date.",
-        "C. The AS may commence works on 26 May immediately after transmitting an informal written notification or email to the BD Structural Engineering section explaining the weather delay.",
-        "D. The RGBC must submit Form BA9 to renew the consent because missing the commencement date specified in Form BA10 automatically revokes consent under Section 20(1)."
+        "A. Yes, because Form BA10 was served 4 days prior, which satisfies the statutory minimum notice period under B(A)R Regulation 20(1).",
+        "B. Yes, provided that the Authorized Person has counter-signed Form BA10 and delivered a site safety supervision plan on 8 June.",
+        "C. No, because under B(A)R Regulation 20(1), Form BA10 must be submitted not less than 7 days prior to the intended date of commencement.",
+        "D. No, because under Section 20(1) of the Buildings Ordinance, works cannot commence until 14 days after the consent date."
       ],
-      "correctIndex": 1,
-      "statutoryRef": "Building (Administration) Regulations (Cap. 123A) Regulation 20(1) & (2); Buildings Ordinance (Cap. 123) Section 40(2A); Specified Form BA10",
-      "rationale": "Regulation 20(1) of the Building (Administration) Regulations requires a notice of commencement in the specified form (Form BA10) to be submitted to the Building Authority not less than 7 days before the commencement date. Crucially, Regulation 20(2) mandates that if the building works are NOT commenced on the date specified in that notice (here, 16 May), the notice lapses and a fresh notice under Regulation 20(1) must be submitted at least 7 days before the new intended commencement date. Commencing on 26 May without a fresh Form BA10 violates Regulation 20 and is punishable under Section 40(2A)."
+      "correctIndex": 2,
+      "statutoryRef": "Building (Administration) Regulations (Cap. 123A) Regulation 20(1); Buildings Ordinance (Cap. 123) Section 40(2A); Specified Form BA10",
+      "rationale": "Under Regulation 20(1) of the Building (Administration) Regulations (Cap. 123A), the registered contractor appointed to carry out building works shall notify the Building Authority on the specified form (Form BA10) of the date on which such works will be commenced not less than 7 days before that date. Submitting on 8 June for a 12 June commencement provides only 4 days, violating Regulation 20(1) and constituting an offence under Section 40(2A) of the Buildings Ordinance."
     },
     {
       "id": 14,
-      "scenario": "A 40-storey mixed-use development reaches substantial physical completion. The lower 5 storeys of retail podium are entirely completed, fire-separated, and fully compliant with approved plans, while upper office floors are undergoing non-structural architectural fit-outs. The developer requires retail tenants to take immediate occupancy. What is the statutory filing procedure?",
+      "scenario": "A 15-storey residential building has completed all structural and architectural works. The developer requires an Occupation Permit (OP) to meet contract handover deadlines. The Authorized Person submits Specified Form BA13 to apply for an Occupation Permit, but the RGBC refuses to endorse Form BA14 because several required statutory emergency vehicular access (EVA) clearance signposts and fire resistance door closures remain incomplete. What are the legal ramifications under the Buildings Ordinance?",
       "options": [
-        "A. The AP must submit Form BA13 for a full Occupation Permit, accompanied by Form BA14 covering the entire 40 storeys signed by the RGBC.",
-        "B. The AP must submit Form BA12 for a Temporary Occupation Permit (TOP) under Section 21(2) of the Buildings Ordinance, accompanied by Form BA14 signed by the RGBC certifying practical completion of the podium building works in compliance with the approved plans.",
-        "C. Retail tenants may occupy the podium under a contractor handover letter without BD involvement, provided the Fire Services Department has issued an FS 172 certificate.",
-        "D. The RGBC can submit Form BA14 directly to the Building Authority without the AP, as Section 21(2) applications do not require AP endorsement."
+        "A. The Building Authority may accept Form BA13 without Form BA14 if the AP furnishes an indemnity bond for the remaining minor items.",
+        "B. Form BA14 is a mandatory statutory certificate of completion by the RGBC under B(A)R Regulation 25(1); without a validly signed BA14 certifying compliance with approved plans and the Ordinance, the Building Authority will refuse the OP application under Section 21(6)(a).",
+        "C. The RGBC's AS can sign Form BA14 with a qualification schedule, allowing the Building Authority to grant a temporary occupation permit within 7 days.",
+        "D. The developer can substitute the RGBC's Form BA14 with an independent registered structural engineer's structural safety letter."
       ],
       "correctIndex": 1,
-      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 21(1) & (2); Building (Administration) Regulations (Cap. 123A) Regulation 25(1); Specified Forms BA12 & BA14",
-      "rationale": "Under Section 21(2) of the Buildings Ordinance, the Building Authority may issue a Temporary Occupation Permit (TOP) for part of a building that has reached completion ahead of the whole building. The application must be made on Form BA12 by the Authorized Person under Regulation 25(1) of the Building (Administration) Regulations, accompanied by Form BA14 signed by the RGBC certifying that the building works for that relevant part have been completed in accordance with the Buildings Ordinance and approved plans."
+      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 21(2), Section 21(6)(a); Building (Administration) Regulations (Cap. 123A) Regulation 25(1); Specified Forms BA13 & BA14",
+      "rationale": "Under Regulation 25(1) of the Building (Administration) Regulations, the RGBC must sign and submit a certificate of completion on Specified Form BA14 alongside the AP's application for an OP on Form BA13. Under Section 21(6)(a) of the Buildings Ordinance, the Building Authority may refuse to issue an occupation permit if any building work has not been completed in accordance with the provisions of the Ordinance and approved plans. Signing BA14 while works are incomplete or attempting to bypass BA14 is contrary to statute and risks criminal liability under Section 40(1AA)."
     },
     {
       "id": 15,
-      "scenario": "A newly erected 30-storey hotel building contains an extensive central mechanical ventilating system with fire dampers, ductworks, and smoke extraction spanning multiple floors. Upon substantial completion, the AP prepares the application for an Occupation Permit under Section 21. Which completion certificate must be submitted in addition to the RGBC's Form BA14?",
+      "scenario": "During the final completion inspection of a high-rise commercial tower, the Registered Specialist Contractor (Ventilation Works) has fully tested and certified the mechanical ventilation and smoke extraction systems. Which statutory certificate must be submitted to the Building Authority along with the RGBC's completion documents to support the Occupation Permit application?",
       "options": [
-        "A. Form BA14A signed by the Registered Specialist Contractor in the Ventilation Works Category (RSC(V)) certifying that the ventilating system complies with the Building (Ventilating Systems) Regulations.",
-        "B. Form BA14 signed jointly by the Registered Fire Services Installation Contractor (RFSIC) and the RGBC.",
-        "C. Form MW02 certifying that all electrical and mechanical services were executed under Class I Minor Works procedures.",
-        "D. A standard letter of compliance from the mechanical ventilation manufacturer, without any statutory specified form."
+        "A. Specified Form BA14A signed by the Registered Specialist Contractor (Ventilation Works) pursuant to B(A)R Regulation 25(2) and Building (Ventilating Systems) Regulations.",
+        "B. Specified Form MW02 signed by the Registered Specialist Contractor under Cap. 123N.",
+        "C. Specified Form BA15 signed exclusively by the Fire Services Department without contractor involvement.",
+        "D. Specified Form BA11 signed by the Registered Structural Engineer."
       ],
       "correctIndex": 0,
       "statutoryRef": "Building (Administration) Regulations (Cap. 123A) Regulation 25(2); Building (Ventilating Systems) Regulations (Cap. 123J); Specified Form BA14A",
-      "rationale": "Under Regulation 25(2) of the Building (Administration) Regulations, an application for an occupation permit under Section 21 of the Buildings Ordinance for any building containing a ventilating system governed by the Building (Ventilating Systems) Regulations (Cap. 123J) must be accompanied by a certificate in the specified form (Form BA14A). Form BA14A must be signed by the Registered Specialist Contractor (Ventilation Works Category) [RSC(V)] certifying practical completion of the ventilating system in accordance with the provisions of Cap. 123J."
+      "rationale": "Under Regulation 25(2) of the Building (Administration) Regulations (Cap. 123A), where ventilating systems are installed in a building, the Registered Specialist Contractor (Ventilation Works category) who carried out such works must submit a certificate of completion on Specified Form BA14A to certify that the ventilation system complies with the provisions of the Building (Ventilating Systems) Regulations (Cap. 123J)."
     },
     {
       "id": 16,
-      "scenario": "A commercial property owner engages an RGBC directly to form a 1.8m-wide structural floor opening in a reinforced concrete slab (classified as Class I Minor Works Item 1.1 under Cap. 123N). The RGBC's Authorized Signatory plans to submit Form MW01 to the Building Authority 7 days prior to commencement and sign it solely as the appointed contractor, without appointing an Authorized Person (AP) or Registered Structural Engineer (RSE).",
+      "scenario": "A building owner engages an RGBC to carry out Class I minor works involving the construction of an external reinforced concrete canopy projecting 1.8 metres over a private yard. The project involves a Prescribed Building Professional (PBP) and the RGBC as the Prescribed Registered Contractor (PRC). Which statutory notification forms and timeframes are mandatory under the Building (Minor Works) Regulation?",
       "options": [
-        "A. The submission is statutorily valid because an RGBC is qualified to design and supervise all Class I Minor Works directly under Section 27 of Cap. 123N.",
-        "B. The submission is unlawful; under Section 27 of the Building (Minor Works) Regulation (Cap. 123N), Class I minor works statutorily require the appointment of a Prescribed Building Professional (AP and, where structural elements are involved, RSE) who must design, supervise, and co-sign Form MW01.",
-        "C. The RGBC may proceed without an AP/RSE provided the slab opening is less than 2m x 2m and does not sever any primary beam.",
-        "D. Form MW01 is only an informational courtesy notice; lack of AP/RSE signature can be rectified after completion on Form MW02."
+        "A. Form MW05 submitted within 14 days after completion of the canopy construction.",
+        "B. Form MW03 submitted not less than 7 days before commencement, and Form MW04 within 14 days after completion.",
+        "C. Form MW01 submitted not less than 7 days before commencement of works, and Form MW02 submitted within 14 days after completion of works.",
+        "D. Form BA10 submitted 7 days prior to commencement and Form BA14 submitted within 28 days of completion."
       ],
-      "correctIndex": 1,
-      "statutoryRef": "Building (Minor Works) Regulation (Cap. 123N) Sections 27 & 28; Buildings Ordinance (Cap. 123) Section 40(2A); Specified Form MW01",
-      "rationale": "Under Section 27 of the Building (Minor Works) Regulation (Cap. 123N), for all Class I minor works, the person for whom the works are carried out must appoint a Prescribed Building Professional (PBP - AP, and RSE if structural design is involved) as well as a Prescribed Registered Contractor (RGBC or Class I RMWC). Form MW01 must be signed by both the appointed PBP and PRC and submitted at least 7 days before commencement. An RGBC attempting to execute Class I works without an appointed PBP acts unlawfully and violates Cap. 123N."
+      "correctIndex": 2,
+      "statutoryRef": "Building (Minor Works) Regulation (Cap. 123N) Sections 27, 28; Specified Forms MW01 & MW02",
+      "rationale": "Under Sections 27 and 28 of the Building (Minor Works) Regulation (Cap. 123N), for Class I minor works, the Prescribed Building Professional (PBP) in conjunction with the Prescribed Registered Contractor (PRC) must submit a notice of commencement on Specified Form MW01 not less than 7 days before commencement, accompanied by prescribed plans. Upon completion, Specified Form MW02 must be submitted within 14 days after completion of the works. Forms MW03/MW04 apply to Class II, and MW05 applies to Class III."
     },
     {
       "id": 17,
-      "scenario": "An incorporated owners' committee engages an RGBC to carry out the repair and replacement of external wall rendering and tiled cladding exceeding 3 storeys in height, categorized as Class II Minor Works under Schedule 1 of Cap. 123N. The RGBC prepares Form MW03 accompanied by plans and photos. When must Form MW03 be submitted, and does the RGBC require a Prescribed Building Professional (AP/RSE)?",
+      "scenario": "An owners' corporation hires an RGBC to carry out Class II minor works consisting of the erection of external metal drying racks exceeding standard projections. The works do not require the appointment of a Prescribed Building Professional (PBP) under Cap. 123N. Which forms must the RGBC submit to the Building Authority, and within what statutory deadlines?",
       "options": [
-        "A. Form MW03 must be submitted at least 7 days before commencement of the works; Class II minor works of this nature do not statutorily require the appointment of an AP or RSE.",
-        "B. Form MW03 must be submitted at least 14 days before commencement, and an RSE must certify the structural stability of the external rendering.",
-        "C. Form MW03 is only submitted after physical completion together with Form MW04 within 14 days.",
-        "D. Form MW03 must be submitted at least 7 days before commencement, but an AP is mandatory for all exterior facade works under Section 30 of Cap. 123N."
+        "A. Specified Form MW03 not less than 7 days before commencement of the works, and Specified Form MW04 within 14 days after the completion of the works.",
+        "B. Specified Form MW01 at least 14 days before commencement, and Specified Form MW02 within 7 days of completion.",
+        "C. Specified Form MW05 within 14 days after completion of the works, with no prior commencement notice required.",
+        "D. Specified Form BA8 prior to commencement and Form BA14 upon completion."
       ],
       "correctIndex": 0,
-      "statutoryRef": "Building (Minor Works) Regulation (Cap. 123N) Sections 30, 31 & 32; Specified Forms MW03 & MW04",
-      "rationale": "Under Sections 30 and 31 of the Building (Minor Works) Regulation (Cap. 123N), Class II minor works can be executed by appointing a Prescribed Registered Contractor (such as an RGBC or registered Class II RMWC) directly, without the mandatory appointment of a Prescribed Building Professional (AP/RSE), unless specifically stipulated for designated items. The contractor must submit Form MW03 along with specified plans/photos not less than 7 days prior to commencement, followed by Form MW04 within 14 days after completion under Section 32."
+      "statutoryRef": "Building (Minor Works) Regulation (Cap. 123N) Sections 30, 31, 32; Specified Forms MW03 & MW04",
+      "rationale": "Under Sections 30, 31, and 32 of the Building (Minor Works) Regulation (Cap. 123N), for Class II minor works not involving a PBP, the Prescribed Registered Contractor (PRC) must submit a notice of commencement on Specified Form MW03 not less than 7 days before commencing the works. Following completion, the PRC must submit a certificate of completion on Specified Form MW04 within 14 days after completion, accompanied by photographic records."
     },
     {
       "id": 18,
-      "scenario": "An RGBC is hired by a flat owner to install a metal supporting rack for an air-conditioning unit projecting 500mm from the external wall, which complies strictly with the criteria of Class III Minor Works Item 3.26 under Cap. 123N. The AS wonders whether prior notification must be lodged with the Building Authority before commencing work on site.",
+      "scenario": "A homeowner hires an RGBC to erect a supporting frame for an air-conditioning unit projecting not more than 750 mm from the external wall of a domestic flat, which is categorized as Class III minor works under Cap. 123N. The RGBC commences work without sending any advance notice to the Buildings Department. What is the statutory validity of this procedure?",
       "options": [
-        "A. The RGBC must submit Form MW03 at least 7 days prior to commencing any installation work on site.",
-        "B. No prior notice of commencement is required before carrying out Class III minor works; under Section 35 of Cap. 123N, the RGBC must submit the notice and certificate of completion on Form MW05 within 14 days after completion of the works.",
-        "C. Class III works require Form MW01 to be submitted 3 days before commencement, but without the need for an AP signature.",
-        "D. Form MW05 must be submitted at least 24 hours prior to starting work, accompanied by a safety supervision plan."
+        "A. It is illegal because all minor works under Cap. 123N require a minimum 7-day prior notification using Form MW01 or MW03.",
+        "B. It is lawful, because Class III minor works do not require prior notification of commencement; the RGBC must instead submit Specified Form MW05 within 14 days after completion.",
+        "C. It is lawful only if the RGBC submits Specified Form MW05 within 28 days after completion of the works.",
+        "D. It is illegal unless the homeowner obtains prior written approval from the Building Authority under Section 14(1) of the Buildings Ordinance."
       ],
       "correctIndex": 1,
       "statutoryRef": "Building (Minor Works) Regulation (Cap. 123N) Section 35; Specified Form MW05",
-      "rationale": "Under Section 35 of the Building (Minor Works) Regulation (Cap. 123N), Class III minor works benefit from the most simplified procedure. There is NO statutory requirement to submit a prior commencement notice before starting Class III works. Instead, the prescribed registered contractor (or registered minor works contractor) must submit a combined notice and certificate of completion in the specified form (Form MW05), accompanied by photographs showing the site before and after the works, within 14 days AFTER the date of completion."
+      "rationale": "Under Section 35 of the Building (Minor Works) Regulation (Cap. 123N), Class III minor works do not require any prior notice of commencement. The Prescribed Registered Contractor (PRC) is only required to submit a notice and certificate of completion on Specified Form MW05, together with plans and photographs, within 14 days after the completion of the works. Commencing without prior notice is fully compliant with the simplified requirements for Class III."
     },
     {
       "id": 19,
-      "scenario": "Under the Household Minor Works Validation Scheme (HMWVS) governed by Section 39C of the Buildings Ordinance and Part 3 of Cap. 123N, an owner seeks to retain an existing unauthorized air-conditioning supporting frame projecting 800mm over an external private lane, erected before the MWCS commenced. What is the statutory filing and legal consequence?",
+      "scenario": "Under the Household Minor Works Validation Scheme (HMWVS) pursuant to Section 39C of the Buildings Ordinance and Part 3 of Cap. 123N, a flat owner engages an RGBC to inspect and validate an existing unauthorized drying rack and air-conditioner supporting frame completed before 1 September 2020. What statutory document must the RGBC submit to validate these unauthorized structures?",
       "options": [
-        "A. The owner and RGBC must submit Form MW06 with photos and safety certification; once validated, the Building Authority will not serve a demolition order under Section 24 on the ground of unauthorized erection, unless it becomes dangerous.",
-        "B. The RGBC must apply for retrospective consent on Form BA9, which transforms the unauthorized rack into an approved building work under Section 14(1).",
-        "C. Form MW06 grants permanent statutory immunity from all Buildings Ordinance provisions, and the frame is deemed exempted from future maintenance inspections.",
-        "D. The submission of Form MW06 requires an AP/RSE appointment and results in the immediate issuance of an Occupation Permit under Section 21."
+        "A. Specified Form BA14 certifying that the structures comply with the latest Building (Planning) Regulations.",
+        "B. Specified Form MW01 giving 7 days advance notice before commencing safety inspection works.",
+        "C. Specified Form MW06 (Validation Scheme - Notice and Certificate of Inspection for Unauthorized Minor Amenity Features) within 14 days after completing the inspection.",
+        "D. Specified Form MW04 certifying practical completion of rectification works under Class II minor works."
       ],
-      "correctIndex": 0,
-      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 39C; Building (Minor Works) Regulation (Cap. 123N) Section 38 & Part 3; Specified Form MW06",
-      "rationale": "Under Section 39C of the Buildings Ordinance and Part 3 of Cap. 123N, prescribed existing unauthorized amenity structures (such as eligible small A/C racks and drying racks) can be retained through the Household Minor Works Validation Scheme. An eligible contractor (e.g. RGBC or registered Class III contractor) inspects, strengthens if necessary, and certifies the safety on Form MW06 submitted to BD. Upon validation, the Building Authority will not serve an enforcement order under Section 24 solely because it was erected without prior approval, though the feature does not become fully 'authorized' and must be properly maintained."
+      "correctIndex": 2,
+      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 39C; Building (Minor Works) Regulation (Cap. 123N) Section 38 & Specified Form MW06",
+      "rationale": "Under Section 39C of the Buildings Ordinance (Cap. 123) and Section 38 of the Building (Minor Works) Regulation (Cap. 123N), for prescribed unauthorized minor amenity structures eligible under the validation scheme, the prescribed building professional or prescribed registered contractor must inspect, certify safety, and submit Specified Form MW06 within 14 days after completing the inspection/strengthening works. Successful validation prevents the Building Authority from issuing a demolition order under Section 24 solely based on unapproved erection."
     },
     {
       "id": 20,
-      "scenario": "A tenant requests an RGBC to carry out internal alteration works in an existing office suite, involving the erection of lightweight plasterboard non-loadbearing partitions that do not involve the structure of the building, do not affect means of escape, and do not increase the design floor load beyond the statutory threshold of 1.2 kPa. How are these works classified under the Buildings Ordinance?",
+      "scenario": "A retail tenant engages an RGBC to remove a 3-metre-wide reinforced concrete structural transfer beam on the ground floor of an occupied commercial building. The tenant insists this work should be executed under the Minor Works Control System (MWCS) to avoid lengthy plan submission. How must the RGBC Authorized Signatory respond under the Buildings Ordinance?",
       "options": [
-        "A. They are Class I Minor Works requiring an AP, RSE, and Form MW01 submission under Section 27 of Cap. 123N.",
-        "B. They are Class II Minor Works requiring Form MW03 submission at least 7 days before commencement under Section 30 of Cap. 123N.",
-        "C. They are Designated Exempted Works / exempted works under Section 41(3) of the Buildings Ordinance and Part 2 of Cap. 123N, which may be carried out without obtaining prior approval, consent, or submitting minor works forms.",
-        "D. Any interior partition work whatsoever requires full Section 14(1) plan approval and Form BA10 commencement notice."
+        "A. Accept the appointment under Class I Minor Works by submitting Form MW01, as any internal demolition can be executed by an RGBC.",
+        "B. Accept the appointment under Class II Minor Works by submitting Form MW03, provided non-destructive scanning is carried out before cutting.",
+        "C. Refuse to proceed under the MWCS, because the demolition of a structural transfer beam affects the structural integrity of the parent building and is NOT a prescribed minor works item under Schedule 1 of Cap. 123N; carrying it out without prior BA plan approval and consent violates Section 14(1) and constitutes an offence under Section 40(2A).",
+        "D. Execute the work as exempted works under Section 41(3) of the Buildings Ordinance since it is wholly located within the private interior of the retail unit."
       ],
       "correctIndex": 2,
-      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 41(3); Building (Minor Works) Regulation (Cap. 123N) Part 2 & Schedule 2; PNAP APP-117",
-      "rationale": "Under Section 41(3) of the Buildings Ordinance and Part 2 / Schedule 2 of the Building (Minor Works) Regulation (Cap. 123N), internal building works in any building that do not involve the structure of the building, do not adversely affect structural safety or fire safety, and meet the designated criteria (such as non-loadbearing partitions not imposing excessive floor loads or obstructing means of escape) are exempted works. They do not require prior approval/consent under Section 14(1), nor do they require minor works statutory notifications (Forms MW01/MW03/MW05)."
+      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 14(1), Section 40(2A), Section 41(3); Building (Minor Works) Regulation (Cap. 123N) Schedule 1",
+      "rationale": "Under Schedule 1 of the Building (Minor Works) Regulation (Cap. 123N), prescribed minor works items strictly delimit structural alterations (e.g., small floor openings or non-load bearing partitions). Demolition of a major structural transfer beam affects the overall stability and structural safety of the building; it is neither an exempted work under Section 41(3) nor a minor work under Cap. 123N. Executing such major structural alteration requires full plan submission/approval and statutory consent under Section 14(1). Commencing without consent is a serious criminal offence under Section 40(2A)."
     },
     {
       "id": 21,
-      "scenario": "During a routine audit of a superstructure site, Buildings Department officers inspect the site office and discover that while architectural working drawings are available, the copy of the foundation and superstructure plans bearing the official approval stamp of the Building Authority is missing because the project manager took them to the head office for dispute resolution meetings. The contractor argues that digitally scanned copies accessible on a tablet computer satisfy the statutory requirement. What is the statutory consequence under the Building (Administration) Regulations (Cap. 123A)?",
+      "scenario": "During an unexpected site audit of an ongoing commercial building site, Buildings Department (BD) officers discover that the approved structural plans, foundation plans, and the site supervision plan are only accessible via a cloud server on tablets, with no physical paper copies kept in the site office. The Authorized Signatory (AS) argues that high-resolution digital copies meet modern construction standards and satisfy statutory requirements.",
       "options": [
-        "A. Digital copies on portable electronic devices satisfy the statutory requirement provided they are legible, accessible, and bear the BD electronic stamp.",
-        "B. The contractor commits an offence under Regulation 43(1) for failing to comply with Regulation 10, as the actual approved plans and documents must be kept on the site throughout execution.",
-        "C. The requirement only applies to demolition and site formation works, so superstructure construction is exempt from keeping physical stamped plans on site.",
-        "D. Only the Authorized Person is legally liable under Regulation 10 for failing to ensure approved plans are stationed at the site office."
+        "A. The AS is correct because Section 14(1) of the Buildings Ordinance permits paperless electronic site offices provided cloud backups are maintained.",
+        "B. The AS is in violation of Regulation 10 of the Building (Administration) Regulations, which mandates that a copy of every approved plan, document, and supervision plan must be kept on the site of building works at all times when works are being executed.",
+        "C. The AS is compliant as long as the electronic tablet can print out full-size hard copies within 24 hours of a formal written request by the Building Authority.",
+        "D. The AS is in violation only if structural casting is actively taking place at the exact moment of the BD audit inspection."
       ],
       "correctIndex": 1,
       "statutoryRef": "Building (Administration) Regulations (Cap. 123A) Regulation 10 & Regulation 43(1)",
-      "rationale": "Under Regulation 10 of the Building (Administration) Regulations (Cap. 123A), the registered contractor shall keep on the site of the building works the approved plans and any documents issued by the Building Authority relating to such works. Failure to comply with Regulation 10 is an offence under Regulation 43(1) punishable by a fine at level 5. Scanned or electronic copies do not satisfy the strict statutory requirement to keep the approved plans on site unless expressly exempted, and the duty rests squarely on the contractor."
+      "rationale": "Under Regulation 10 of the Building (Administration) Regulations (Cap. 123A), every registered contractor executing building works must keep on the site of the works a copy of every approved plan and document relating to the works, as well as the site supervision plan. Failing to maintain these required plans and documents on site is an offence under Regulation 43(1). Maintaining cloud access or digital copies on tablets does not satisfy the express statutory mandate of Regulation 10 unless specifically exempted by the Building Authority."
     },
     {
       "id": 22,
-      "scenario": "A dispute arises between a developer and a registered general building contractor (RGBC) nine months after the Building Authority issued an Occupation Permit for an industrial redevelopment. The developer requests certified site logs, concrete batching records, and steel reinforcement tensile mill test certificates, but the contractor's contract administrator reveals that all paper supervisory logs and original mill certificates were destroyed during office decontamination four months after project completion. What is the RGBC's statutory exposure under Cap. 123A?",
+      "scenario": "A dispute occurs between a developer and a registered general building contractor (RGBC) nine months after the issuance of an Occupation Permit for a residential tower. The developer demands all mill test certificates, concrete cube crush records, and site supervision daily logbooks, but the RGBC's site administration claims that statutory record retention obligations ended upon issuance of the Occupation Permit and shredded the documents.",
       "options": [
-        "A. The RGBC is fully compliant because test records and supervisory logs need only be retained until the issuance of the Occupation Permit.",
-        "B. The RGBC commits an offence under Regulation 43(1) for contravening Regulation 11, which obligates the registered contractor to retain all test records and supervisory logs for not less than 12 months after the date of completion.",
-        "C. The RGBC is liable only if the Building Authority issues a formal Section 24 removal order regarding the concrete works.",
-        "D. The statutory retention period under Regulation 11 applies exclusively to the Registered Structural Engineer, exempting the contractor from post-completion record keeping."
+        "A. The RGBC acted lawfully because contractor duties under the Buildings Ordinance terminate immediately upon the issuance of an Occupation Permit under Section 21.",
+        "B. The RGBC breached Regulation 11 of the Building (Administration) Regulations, which requires the registered contractor to retain all test records and supervisory logs for not less than 12 months from the date of completion of the building works.",
+        "C. The RGBC is liable only if the Building Authority specifically served a Section 24 order before the documents were destroyed.",
+        "D. The RGBC complied with statutory duty provided summary electronic spreadsheets were emailed to the Authorized Person prior to document shredding."
       ],
       "correctIndex": 1,
       "statutoryRef": "Building (Administration) Regulations (Cap. 123A) Regulation 11 & Regulation 43(1)",
-      "rationale": "Regulation 11 of the Building (Administration) Regulations requires every registered contractor to keep and retain on record all test records and supervisory logs relating to the building works for a period of not less than 12 months after the date of completion of the works. Destruction of these records four months after completion directly violates Regulation 11 and constitutes an offence under Regulation 43(1) attracting criminal liability and fines."
+      "rationale": "Regulation 11 of the Building (Administration) Regulations (Cap. 123A) explicitly requires every registered general building contractor to keep and retain all test records, mill certificates, and supervisory logs for a period of not less than 12 months from the completion of the building works to which they relate. Shredding or disposing of these records 9 months after completion constitutes an offence under Regulation 43(1)."
     },
     {
       "id": 23,
-      "scenario": "An RGBC receives written consent under Section 16(1)(b) of the Buildings Ordinance to commence basement excavation on Tuesday, 1 September. Eager to meet contractual milestones, the Authorized Signatory submits Form BA10 (Notice of Commencement) via electronic transmission on Wednesday, 2 September, specifying that site excavation works will officially commence on Monday, 7 September. What is the legal validity of this notice under the Building (Administration) Regulations?",
+      "scenario": "An RGBC receives written consent from the Building Authority on Friday, 3 March to execute superstructure works. Eager to meet contractual milestones, the RGBC submits a Notice of Commencement on Specified Form BA10 on Monday, 6 March specifying a commencement date of Wednesday, 8 March, and begins core wall erection on that same Wednesday.",
       "options": [
-        "A. The notice is valid because 5 days' advance notice is sufficient under active Building (Administration) Regulations.",
-        "B. The notice is defective because Regulation 20(1) requires Form BA10 to specify a date not less than 7 days after the date on which the notice is given to the Building Authority.",
-        "C. The notice is void because Form BA10 must be submitted at least 14 days prior to commencement if excavation exceeds 1.5 metres in depth.",
-        "D. The notice is valid provided the Authorized Person countersigns Form BA10 on or before Sunday, 6 September."
+        "A. The commencement is lawful because written consent under Section 16(1)(b) was already granted by the Building Authority prior to commencement.",
+        "B. The commencement is lawful provided the Authorized Person countersigned the Form BA10 and verbally notified the BD case officer.",
+        "C. The RGBC has violated Regulation 20(1) of the Building (Administration) Regulations by failing to give the Building Authority not less than 7 days' prior notice of the intended commencement date.",
+        "D. The RGBC is fully compliant because statutory notice periods exclude weekends and public holidays under the General Holidays Ordinance."
       ],
-      "correctIndex": 1,
-      "statutoryRef": "Building (Administration) Regulations (Cap. 123A) Regulation 20(1); Buildings Ordinance (Cap. 123) Section 40(2A)",
-      "rationale": "Regulation 20(1) of the Building (Administration) Regulations dictates that the registered contractor must give notice of commencement in the specified form (Form BA10) specifying a date of commencement that is not less than 7 days after the date on which the notice is given. Notice submitted on 2 September nominating 7 September constitutes only 5 days' notice, rendering the notice invalid and commencing works on 7 September an offence under Section 40(2A) of the Buildings Ordinance."
+      "correctIndex": 2,
+      "statutoryRef": "Building (Administration) Regulations (Cap. 123A) Regulation 20(1) & Buildings Ordinance (Cap. 123) Section 40(2A)",
+      "rationale": "Regulation 20(1) of the Building (Administration) Regulations (Cap. 123A) mandates that a registered contractor must give not less than 7 days' notice in writing in the specified form (Form BA10) to the Building Authority of the intended date of commencement of building works. Submitting Form BA10 on 6 March for an 8 March commencement gives only 2 days' notice, directly violating Regulation 20(1) and attracting criminal liability under Section 40(2A) of the Buildings Ordinance."
     },
     {
       "id": 24,
-      "scenario": "During the erection of an intricate cantilevered transfer girder system, the RGBC's designated full-time site agent falls ill and departs the site. The Authorized Signatory instructs a junior safety officer with no structural engineering background to oversee the continuous concreting and formwork striking operations while off-site phone updates are provided. Which statutory provision is directly breached by the contractor?",
+      "scenario": "During the erection of complex transfer plate formwork and falsework on a high-density urban site, the RGBC's sole Authorized Signatory (AS) departs for an overseas family vacation for three weeks without appointing a competent site agent or authorized representative to provide on-site direction. When BD inspects the site, they find heavy structural steel fixing proceeding unsupervised.",
       "options": [
-        "A. Building (Planning) Regulations Regulation 49 for inadequate structural shielding.",
-        "B. Building (Administration) Regulations Regulation 26, which mandates continuous supervision by a qualified representative of the registered contractor during the execution of building works.",
-        "C. Building (Administration) Regulations Regulation 34 for failing to renew statutory consent.",
-        "D. Building (Minor Works) Regulation Section 27 for lack of qualified supervision."
+        "A. The RGBC and AS have violated Regulation 26 of the Building (Administration) Regulations and Section 9(5)(a) of the Buildings Ordinance for failing to provide continuous supervision of the building works.",
+        "B. The AS is fully protected because continuous supervision under the Buildings Ordinance is the exclusive legal duty of the Registered Structural Engineer and his TCPs.",
+        "C. The RGBC is compliant provided the sub-contractor's trade foremen possess more than 10 years of site experience and hold valid safety cards.",
+        "D. Regulation 26 only applies to foundation works, so superstructure formwork does not require contractor supervision."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "statutoryRef": "Building (Administration) Regulations (Cap. 123A) Regulation 26 & Buildings Ordinance (Cap. 123) Section 9(5)(a)",
-      "rationale": "Regulation 26 of the Building (Administration) Regulations states that a registered contractor shall provide continuous supervision to the building works by appointing a competent representative with sufficient experience and qualifications. Leaving a high-risk structural operation in the hands of an unqualified officer while delegating supervision off-site breaches Regulation 26 and Section 9(5)(a) of the Buildings Ordinance."
+      "rationale": "Under Regulation 26 of the Building (Administration) Regulations (Cap. 123A) and Section 9(5)(a) of the Buildings Ordinance (Cap. 123), a registered general building contractor must give continuous supervision to the execution of the building works. Leaving the site without an appointed, qualified representative to provide continuous supervision during active structural construction violates Regulation 26 and constitutes professional misconduct and an offence under Section 9(5) and Section 40."
     },
     {
       "id": 25,
-      "scenario": "An RGBC was granted consent under Section 16(1)(b) to construct an institutional building on 1 March 2023. Site operations were paused due to corporate reorganization, and the 24-month statutory validity period under Section 20(2) of the Buildings Ordinance is approaching expiry on 28 February 2025. The contractor's AS requests an extension by submitting an informal letter. How must a renewed consent be legally processed and evidenced under the active provisions of the Buildings Ordinance and Building (Administration) Regulations?",
+      "scenario": "An RGBC was granted written consent under Section 16(1)(b) to construct superstructure works on 5 January. Due to contractual disputes between the developer and adjacent landowners, no works were commenced by 5 April (exceeding 3 months). The RGBC intends to start works on 15 April under the original consent document.",
       "options": [
-        "A. The RGBC must apply using Form BA9, and upon approval under Section 20(2), the Building Authority endorses the renewed consent directly on the original notice of consent pursuant to Regulation 34.",
-        "B. Consent is automatically extended for 12 months pursuant to repealed Regulation 27 upon filing an affidavit of intent.",
-        "C. The contractor must submit a fresh Form BA8 followed by an entirely new general building plan submission under Section 14(1).",
-        "D. The Authorized Person must issue a certificate of temporary suspension under Section 20(1) which permanently freezes expiry."
+        "A. The RGBC may commence immediately because written consents issued under Section 16(1)(b) remain valid for 24 months automatically.",
+        "B. Under Section 20(1) of the Buildings Ordinance, the consent is deemed revoked because works did not commence within 3 months; the RGBC must apply for renewal on Form BA9 and obtain an endorsement under Regulation 34 before commencing.",
+        "C. The RGBC may proceed under Section 20(2) provided the AP submits a letter of explanation within 14 days after starting works.",
+        "D. The original consent remains valid indefinitely as long as the approved plans have not been withdrawn or amended."
       ],
-      "correctIndex": 0,
-      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 20(2); Building (Administration) Regulations (Cap. 123A) Regulation 34; Form BA9",
-      "rationale": "Under BO Section 20(2), consent to commence or carry out building works is deemed revoked if the works are not commenced within 24 months, but may be renewed upon application (via Form BA9). Regulation 34 of the Building (Administration) Regulations stipulates that when the Building Authority renews a consent under Section 20, he shall endorse such renewed consent on the notice of consent. Note that Regulation 27 was repealed and cannot be cited."
+      "correctIndex": 1,
+      "statutoryRef": "Buildings Ordinance (Cap. 123) Section 20(1) & (2); Building (Administration) Regulations (Cap. 123A) Regulation 34 & Specified Form BA9",
+      "rationale": "Under Section 20(1) of the Buildings Ordinance, a consent to commence building works is deemed to be revoked if the works are not commenced within 3 months from the date of the consent. Under Section 20(2) and B(A)R Regulation 34, the contractor/AP must apply for renewal using Specified Form BA9, and the renewal must be endorsed on the notice of consent by the Building Authority before any works can be lawfully commenced."
     },
     {
       "id": 26,
-      "scenario": "An RGBC is constructing a public covered walkway and hoarding adjoining a major urban thoroughfare under PNRC 4 (Appendix A). Due to an existing utility cabinet on the pavement, the site supervisor erects the covered walkway with an internal clear walking width of 0.95 metres and an overhead ceiling clearance of 2.30 metres. What do the minimum geometric requirements under PNRC 4 and Building (Planning) Regulations require?",
+      "scenario": "To accommodate construction labor working on night shifts, an RGBC erects a two-storey temporary container structure on the site compound fitted with bunk beds, air conditioning, and cooking facilities. The RGBC claims that under Part IX of the Building (Planning) Regulations, temporary contractor's sheds are exempt from standard domestic building controls.",
       "options": [
-        "A. The installation is compliant because minimum dimensions are 0.90 m width and 2.10 m clear height.",
-        "B. The installation breaches PNRC 4 standards, which require a minimum clear walking width of 1.10 metres and a minimum clear headroom of 2.50 metres.",
-        "C. Only the clear headroom of 2.30 m is non-compliant, as PNRC 4 permits walkways to narrow to 0.80 m where utilities obstruct.",
-        "D. PNRC 4 guidelines apply only to vehicular gantries; pedestrian hoardings are completely unregulated."
+        "A. The RGBC is permitted to house workers on site provided fire extinguishers are installed every 10 meters.",
+        "B. The RGBC violates Building (Planning) Regulations Part IX (Regulation 53/55), as temporary contractor's sheds or offices erected on site must not be used for human habitation.",
+        "C. Temporary site structures can be used for domestic living quarters as long as the duration of the works does not exceed 180 days.",
+        "D. Part IX allows residential use of temporary sheds provided the AP submits Form BA14A within 7 days of worker occupancy."
       ],
       "correctIndex": 1,
-      "statutoryRef": "Practice Note for Registered Contractors PNRC 4 (Appendix A) & Building (Planning) Regulations (Cap. 123F) Regulation 49",
-      "rationale": "According to PNRC 4 (Appendix A) and standard conditions imposed under B(P)R Regulation 49, covered walkways erected over or alongside public footpaths must maintain a minimum clear walking width of not less than 1.10 metres and a minimum vertical clear headroom of not less than 2.50 metres. Both dimensions in the scenario violate these mandatory parameters."
+      "statutoryRef": "Building (Planning) Regulations (Cap. 123F) Part IX (Regulations 53 & 55)",
+      "rationale": "Under Building (Planning) Regulations Part IX (in particular Regulations 53 and 55), temporary buildings, builder's sheds, and contractor's offices erected on construction sites are strictly prohibited from being used for human habitation. Using temporary on-site sheds as sleeping quarters or domestic accommodation is a serious breach of statutory planning regulations."
     },
     {
       "id": 27,
-      "scenario": "During pipe-jacking works executed by an RGBC within the Railway Protection Zone (RPZ), geotechnical monitoring instrumentation reveals that the vertical settlement of the active operating railway track has reached 20 mm. The contract manager suggests waiting until the critical deformation limit of 25 mm is reached before alerting MTR Corporation Limited (MTRCL) and the Buildings Department. What is the RGBC's immediate statutory and professional obligation under PNRC 14?",
+      "scenario": "An RGBC erects a temporary hoarding and covered walkway on a public footway to protect pedestrians during external facade renovation. During an audit, BD inspects the covered walkway and measures a clear walkway width of 0.95 metres and a clear headroom of 2.30 metres between the finished walkway decking and the lowest projecting structural steel cross-beam.",
       "options": [
-        "A. Wait until settlement reaches 25 mm, as 20 mm is merely an internal contractor caution threshold with no notification obligation.",
-        "B. Immediately suspend the relevant works, notify the Building Authority and MTRCL, implement pre-agreed contingency/remedial measures, and submit an assessment review under the Alert/Alarm/Action trigger mechanism.",
-        "C. Proceed with excavation at reduced speed while increasing grouting pressure without notifying external parties until the shift finishes.",
-        "D. Only inform the Registered Geotechnical Engineer (RGE), who has sole discretion whether or not to halt operations."
+        "A. The covered walkway complies fully with PNRC 4 as the minimum requirement is 0.9m width and 2.1m headroom.",
+        "B. The walkway breaches PNRC 4 (Appendix A) standards, which prescribe that a covered walkway must provide a minimum clear width of 1.1 metres and a minimum clear headroom of 2.5 metres throughout its entire length.",
+        "C. The headroom is defective, but the 0.95m width is acceptable if reflective hazard tape is wrapped around the supporting posts.",
+        "D. Hoardings and covered walkways are entirely exempt from prescriptive dimensional rules under the Buildings Ordinance provided they are designed by a TCP T3."
       ],
       "correctIndex": 1,
-      "statutoryRef": "Practice Note for Registered Contractors PNRC 14 (PNAP APP-24) & Buildings Ordinance (Cap. 123) Section 17(1)",
-      "rationale": "Under PNRC 14, stringent monitoring protocols govern works in the Railway Protection Zone. A settlement of 20 mm represents the standard 'Alert/Alarm' trigger requiring the immediate suspension of relevant works, prompt reporting to BD and MTRCL, review of construction procedures, and execution of predetermined mitigation measures before any resumption."
+      "statutoryRef": "Practice Note for Registered Contractors PNRC 4 (Appendix A) & Building (Planning) Regulations (Cap. 123F) Regulation 49",
+      "rationale": "According to Practice Note for Registered Contractors PNRC 4 (Appendix A) and standard approval conditions for hoardings/covered walkways over public footpaths under B(P)R Reg. 49, covered walkways must maintain a minimum clear walkway width of not less than 1.1 m and a minimum clear headroom of not less than 2.5 m. A width of 0.95 m and headroom of 2.30 m violate these minimum mandatory criteria."
     },
     {
       "id": 28,
-      "scenario": "An RGBC corporate contractor has only one Authorized Signatory (AS) listed on the register. The AS resigns abruptly over an ethical conflict regarding substandard rebar fabrication and tenders formal notice to both the contractor and the Buildings Department. The contractor's managing director directs the site managers to continue all scheduled structural works while advertising for a new AS. What is the mandatory legal outcome under PNRC 38 and the Buildings Ordinance?",
+      "scenario": "An RGBC is executing sheet piling and excavation works within the MTR Railway Protection Zone under an approved monitoring scheme with an Alert limit of 20mm. At 09:00, geotechnical monitoring instrumentation records settlement of 21.5mm on the railway track bed. The RGBC site team decides to continue driving sheet piles until the end of the shift to secure the trench before notifying anyone.",
       "options": [
-        "A. The contractor may continue works uninterrupted for up to 60 days under a grace period to appoint an acting AS.",
-        "B. All building works on all active sites under the contractor must immediately stop until a replacement AS is approved, and failure to cease works is an offence under Section 40(2A).",
-        "C. The company's Technically Competent Person T5 (TCP-T5) automatically assumes legal authority of the AS, allowing works to proceed.",
-        "D. The developer may appoint an external Authorized Person to sign site notices on behalf of the contractor."
+        "A. The RGBC acted correctly because only the Action trigger (35mm) requires notifying MTRCL and suspending works.",
+        "B. Under PNRC 14 (PNAP APP-24) and Section 17(1) conditions, exceeding the 20mm Alert level requires immediate notification to the BD and MTRCL, reviewing site procedures, and if movement continues toward critical limits, ceasing works immediately to ensure railway safety.",
+        "C. Monitoring triggers in the Railway Protection Zone are non-binding guidelines that do not carry statutory or regulatory consequences.",
+        "D. The RGBC only needs to record the 21.5mm reading in the TCP logbook within 14 days of completion of sheet piling."
       ],
       "correctIndex": 1,
-      "statutoryRef": "Practice Note for Registered Contractors PNRC 38 Section 4 & Buildings Ordinance (Cap. 123) Sections 9(5), 9(6) & 40(2A)",
-      "rationale": "Under PNRC 38, where a contractor has only one AS and that individual ceases to act, the contractor ceases to be qualified to carry out building works. The contractor must immediately stop all works until a qualified replacement AS has been accepted and registered by the Building Authority. Carrying out works without an AS contravenes Section 9 and constitutes an offence under Section 40(2A)."
+      "statutoryRef": "Practice Note for Registered Contractors PNRC 14 (PNAP APP-24) & Buildings Ordinance (Cap. 123) Section 17(1)",
+      "rationale": "Under PNRC 14 / PNAP APP-24 and statutory conditions imposed under Section 17(1) of the Buildings Ordinance for works within the Railway Protection Zone, pre-determined monitoring trigger levels (Alert, Alarm, Action) are strictly enforceable. Reaching the Alert limit (20mm) triggers mandatory immediate notification to MTRCL and BD, immediate joint site review, and suspension if safety is jeopardized. Continuing excavation without notification violates statutory conditions."
     },
     {
       "id": 29,
-      "scenario": "During the construction of a commercial podium, the RGBC's site team discovers that an exit passageway forming part of the required Means of Escape (MOE) shown on the approved plans as 1.50 metres wide has been encroached upon by an electrical riser wall, reducing the clear width to 0.95 metres. The contractor's AS considers this a permissible 'minor amendment' under PNAP APP-55 / PNRC 52 that can be regularized on the as-built submission upon completion. Is this view legally correct?",
+      "scenario": "A specialist foundation contractor registered as an RGBC has only one approved Authorized Signatory (AS). Due to an acute health emergency, the sole AS resigns immediately and ceases all duties on site. The managing director instructs the project manager to continue casting the remaining bored piles because concrete deliveries have already been scheduled for the next 10 days.",
       "options": [
-        "A. Yes, because any spatial deviation under 0.6 metres falls within the minor amendment tolerance criteria under PNRC 52.",
-        "B. No, because modifications that adversely affect the designated Means of Escape or reduce statutory clear widths below statutory/approved limits fall strictly outside the minor amendments framework and require prior formal amendment plan approval under Section 14(1).",
-        "C. Yes, provided the total aggregate exit capacity of the entire podium exceeds the calculated occupant load by 20%.",
-        "D. No, but the contractor can bypass plan submission if the Fire Services Department signs an exemption waiver."
+        "A. The RGBC may continue casting bored piles indefinitely as long as an Registered Professional Engineer (Geotechnical) acts as temporary caretaker.",
+        "B. Under PNRC 38 Section 4 and Section 9 of the Buildings Ordinance, when an RGBC ceases to have an approved AS, all building works must cease immediately, and the contractor must notify the BD within 7 days; works cannot resume until an acceptable replacement AS is approved.",
+        "C. Works may proceed for up to 90 days without an AS provided the AP assumes direct statutory liability under Section 40.",
+        "D. The contractor may replace the AS by notifying the BD on Form BA8 within 14 days of completing the scheduled concrete pours."
       ],
       "correctIndex": 1,
-      "statutoryRef": "PNAP APP-55 / PNRC 52 & Buildings Ordinance (Cap. 123) Section 14(1) & Section 40(2A)",
-      "rationale": "PNAP APP-55 and PNRC 52 strictly prohibit treating structural or layout modifications that compromise life safety, fire safety, or designated Means of Escape (MOE) widths as minor amendments regularizable upon completion. Altering an exit passageway clear width from 1.50m to 0.95m breaches fundamental MOE codes and requires prior plan approval and consent before execution under Section 14(1)."
+      "statutoryRef": "Practice Note for Registered Contractors PNRC 38 Section 4 & Buildings Ordinance (Cap. 123) Sections 9(5), 9(6) & 40(2A)",
+      "rationale": "Under PNRC 38 Section 4, a registered contractor must have at least one approved Authorized Signatory. If the sole AS ceases to act, the contractor cannot satisfy Section 9(5) and (6) of the Buildings Ordinance. All building works must cease immediately. The contractor must notify the BD within 7 days. Carrying on building works without an approved AS constitutes an offence under Section 40(2A)."
     },
     {
       "id": 30,
-      "scenario": "Under the Code of Practice for Site Safety Supervision (SSPS Code), an RGBC executes a major basement excavation. The contractor proposes that its appointed TCP-T3 in the Contractor's Stream also concurrently act as the TCP-T3 representative for the Registered Structural Engineer's (RSE) stream on the same site to ensure seamless cross-disciplinary communication and cost efficiency. Is this concurrent appointment permissible under the SSPS Code?",
+      "scenario": "On a site involving deep excavation and basement construction, the RGBC appoints an experienced civil engineer to serve concurrently as the Contractor's Technically Competent Person Grade T4 (Contractor Stream) and as the Registered Structural Engineer's TCP Grade T3 (RSE Stream) to save operational costs and improve coordination efficiency.",
       "options": [
-        "A. Yes, cross-stream concurrent appointments are encouraged by the SSPS Code provided the TCP holds dual qualifications.",
-        "B. No, the SSPS Code strictly prohibits a TCP from undertaking concurrent appointments across different streams (AP, RSE, RGE, or Contractor) on the same project due to inherent conflict of interest.",
-        "C. Yes, provided the Building Authority issues written permission under Section 42 of the Buildings Ordinance.",
-        "D. Yes, but only if the excavation depth does not exceed 4.5 metres."
+        "A. This concurrent appointment is lawful provided the engineer works full-time on site and holds dual corporate memberships in HKIE.",
+        "B. Under the Code of Practice for Site Safety Supervision (SSPS Code) and PNRC 38, cross-stream concurrent appointments are strictly prohibited because TCPs in the Contractor stream and the AP/RSE stream carry separate, independent supervisory checks and balances.",
+        "C. The concurrent appointment is permissible if the Authorized Person formally approves the arrangement in the Site Safety Supervision Plan submitted on Form BA10.",
+        "D. Cross-stream concurrent appointments are allowed for excavation works provided the excavation depth does not exceed 15 metres."
       ],
       "correctIndex": 1,
       "statutoryRef": "Code of Practice for Site Safety Supervision (SSPS Code) Section 5 & Practice Note for Registered Contractors PNRC 38",
-      "rationale": "The Code of Practice for Site Safety Supervision establishes distinct, independent supervisory streams (AP stream, RSE stream, RGE stream, and Contractor stream). A TCP cannot act concurrently in more than one functional stream on the same site, as doing so destroys the vital system of independent oversight and cross-checks required by law."
+      "rationale": "Under the Code of Practice for Site Safety Supervision (SSPS Code) and PNRC 38, the Contractor stream and the AP/RSE/RGE streams represent distinct, independent tiers of the safety supervisory system. A TCP cannot hold concurrent appointments across different functional streams (e.g., cannot be both RSE TCP and Contractor TCP) because that destroys the independent check-and-balance structure mandated by the Buildings Ordinance."
     }
   ]
 }
